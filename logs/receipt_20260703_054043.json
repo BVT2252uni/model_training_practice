@@ -1,0 +1,19 @@
+{
+  "timestamp": "20260703_054043",
+  "extracted_fields": {
+    "COMPANY": "ABC HO TRADING",
+    "DATE": "09 / 01 / 2019",
+    "ADDRESS": "No , 2 & 4 , JALAN HARMONT 3/2, TAMAN DESA HARMONT. 81100 JOHOR BAHRUJOHOR",
+    "TOTAL": ""
+  },
+  "statistics": {
+    "total_fields_found": 3,
+    "average_confidence": 0.9380645429646527,
+    "fields": {
+      "COMPANY": 0.8681993126869202,
+      "ADDRESS": 0.9658489929305182,
+      "DATE": 0.9801453232765198
+    }
+  },
+  "average_confidence": 0.9380645429646527
+}

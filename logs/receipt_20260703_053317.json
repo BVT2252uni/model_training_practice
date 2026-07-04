@@ -1,0 +1,20 @@
+{
+  "timestamp": "20260703_053317",
+  "extracted_fields": {
+    "COMPANY": "OJC MARKETING SDN BHD",
+    "DATE": "15 / 01 / 2019",
+    "ADDRESS": "NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, 81750 MASAI, JOHOR",
+    "TOTAL": "193"
+  },
+  "statistics": {
+    "total_fields_found": 4,
+    "average_confidence": 0.9527321340033301,
+    "fields": {
+      "COMPANY": 0.9589742488331265,
+      "ADDRESS": 0.8779368339865297,
+      "DATE": 0.9820174694061279,
+      "TOTAL": 0.9919999837875366
+    }
+  },
+  "average_confidence": 0.9527321340033301
+}

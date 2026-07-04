@@ -1,0 +1,20 @@
+{
+  "timestamp": "20260703_054131",
+  "extracted_fields": {
+    "COMPANY": "SO ON HUAT MACHINERY ENTERPRISE",
+    "DATE": "11 / 01 / 2019",
+    "ADDRESS": "NO . 53 JALAN PUTRA 1, TAMAN SRI PUTRA, 81200 JOHOR BAHRU JOHOR",
+    "TOTAL": "327"
+  },
+  "statistics": {
+    "total_fields_found": 4,
+    "average_confidence": 0.9762779460453884,
+    "fields": {
+      "COMPANY": 0.9634263542565433,
+      "ADDRESS": 0.9565816081705547,
+      "DATE": 0.9913078308105469,
+      "TOTAL": 0.9937959909439087
+    }
+  },
+  "average_confidence": 0.9762779460453884
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "20260703_053945",
+  "extracted_fields": {
+    "COMPANY": "BOOK TAK",
+    "DATE": "25 / 12 / 2018",
+    "ADDRESS": "NO . 5 ? 55,57 & 59, JALAN SAGU 18, TAMAN DAYA 81100 JOHOR BAHRU, JOHOR",
+    "TOTAL": "9"
+  },
+  "statistics": {
+    "total_fields_found": 4,
+    "average_confidence": 0.8931894468267759,
+    "fields": {
+      "COMPANY": 0.7381097873051962,
+      "ADDRESS": 0.8545245635509492,
+      "DATE": 0.9962727785110473,
+      "TOTAL": 0.9838506579399109
+    }
+  },
+  "average_confidence": 0.8931894468267759
+}

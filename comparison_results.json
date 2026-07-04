@@ -1,0 +1,37 @@
+{
+  "LayoutLMv3": {
+    "avg_time_sec": 0.997,
+    "errors": 0,
+    "size_mb": 501,
+    "avg_f1": 0.2250,
+    "samples_processed": 100
+  },
+  "Donut": {
+    "avg_time_sec": 8.292,
+    "errors": 0,
+    "size_mb": 810,
+    "avg_f1": 0.0875,
+    "samples_processed": 100
+  },
+  "GOT-OCR": {
+    "avg_time_sec": 57.639,
+    "errors": 0,
+    "size_mb": 1120,
+    "avg_f1": 0.23,
+    "samples_processed": 100
+  },
+  "Qwen2-VL": {
+    "avg_time_sec": 436.764,
+    "errors": 0,
+    "size_mb": 4000,
+    "avg_f1": 0.88,
+    "samples_processed": 100
+  },
+  "DistilBERT-NER": {
+    "avg_time_sec": 0.561,
+    "errors": 0,
+    "size_mb": 265,
+    "avg_f1": 0.0,
+    "samples_processed": 100
+  }
+}

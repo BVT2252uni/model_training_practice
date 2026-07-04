@@ -1,0 +1,20 @@
+{
+  "timestamp": "20260703_053550",
+  "extracted_fields": {
+    "COMPANY": "SW C ENTERPRISE SDN BHD",
+    "DATE": "08 / 01 / 2018",
+    "ADDRESS": "no . 5 - 7, Jalan Mahagoni 7/1, Sekysen 4, Bandar Utama, 44300 Batang Kali, Selangor",
+    "TOTAL": "8"
+  },
+  "statistics": {
+    "total_fields_found": 4,
+    "average_confidence": 0.9539161904652913,
+    "fields": {
+      "COMPANY": 0.9799810349941254,
+      "ADDRESS": 0.9426793690522512,
+      "DATE": 0.9778271913528442,
+      "TOTAL": 0.9151771664619446
+    }
+  },
+  "average_confidence": 0.9539161904652913
+}
